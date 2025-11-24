@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Bài tập 3</title>
+    <link rel="stylesheet" href="styleb3.css">
+</head>
+<body>
+
+<h2 id="timer">10:00</h2>
+
+<div id="modal" class="hidden">
+    <div class="modal-box">Hết giờ!</div>
+</div>
+
+<script src="S3.js"></script>
+</body>
+</html>
+<!-- 
+Giải thích tư duy
+
+Dùng setInterval() chạy mỗi giây → cập nhật UI.
+
+Dừng interval bằng clearInterval() khi hết giờ → tránh memory leak.
+
+Hiển thị modal bằng cách remove class hidden.
+
+Nếu deploy lên hosting, đồng hồ chạy client-side → không phụ thuộc server.
+
+Nếu cần đồng bộ thời gian server, có thể lấy timestamp từ API → tránh user tự chỉnh giờ.-->

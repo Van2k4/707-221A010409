@@ -1,0 +1,12 @@
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 15px;
+}
+
+.product {
+    padding: 10px;
+    background: #f1f1f1;
+    border-radius: 8px;
+    text-align: center;
+}

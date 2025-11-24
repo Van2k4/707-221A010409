@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Bài tập 1</title>
+    <link rel="stylesheet" href="css/styleb1.css">
+</head>
+<body>
+
+<h2>Danh sách sản phẩm</h2>
+
+<input id="search" type="text" placeholder="Tìm sản phẩm...">
+<button onclick="searchProduct()">Tìm</button>
+
+<div id="product-list" class="grid"></div>
+
+<script src="S1.js"></script>
+</body>
+</html>
+<!-- Giải thích tư duy
+
+Dùng .trim() để bỏ khoảng trắng thừa.
+
+Chuyển về lowercase để tìm kiếm không phân biệt hoa thường.
+
+Loại bỏ ký tự <>/ để tránh user nhập đoạn script gây injection.
+
+Sử dụng .filter() để tối ưu tìm kiếm thay vì vòng lặp thủ công.
+
+Tách hàm renderProducts() để dễ tái sử dụng và bảo trì.-->

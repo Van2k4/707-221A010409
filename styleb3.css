@@ -1,0 +1,26 @@
+#timer {
+    font-size: 40px;
+    text-align: center;
+}
+
+.red {
+    color: red;
+    animation: blink 1s infinite;
+}
+
+@keyframes blink {
+    0% { opacity: 1; }
+    50% { opacity: 0.3; }
+}
+
+#modal.hidden { display: none; }
+
+.modal-box {
+    position: fixed;
+    top: 40%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: white;
+    padding: 40px;
+    border-radius: 10px;
+}

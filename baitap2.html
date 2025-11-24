@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Bài tập 2</title>
+    <link rel="stylesheet" href="styleb2.css">
+</head>
+<body>
+<h2 style="text-align:center;">Đăng ký người dùng</h2>
+
+<form id="form">
+    <input id="name" type="text" placeholder="Tên" required>
+    <input id="email" type="email" placeholder="Email" required>
+    <input id="password" type="password" placeholder="Mật khẩu" required>
+    <label><input id="agree" type="checkbox"> Đồng ý điều khoản</label>
+    <button type="submit">Đăng ký</button>
+</form>
+
+<script src="S2.js"></script>
+</body>
+</html>
+<!-- 
+Giải thích tư duy
+
+Dùng preventDefault() để tránh form reload trang.
+
+Validate email với Regex chuẩn.
+
+Mật khẩu phải đủ mạnh → có chữ hoa, chữ thường, số.
+
+Chỉ lưu LocalStorage khi tất cả hợp lệ → tránh lưu dữ liệu rác.
+
+LocalStorage không mã hóa → không dùng cho thông tin nhạy cảm (bảo mật).-->
